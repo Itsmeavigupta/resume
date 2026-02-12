@@ -3,6 +3,7 @@ import { Inter, JetBrains_Mono } from "next/font/google";
 import { SITE_CONFIG } from "@/lib/constants";
 import { Navbar } from "@/components/layout/navbar";
 import { Footer } from "@/components/layout/footer";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
 
 // ─── Fonts (spec: Inter + JetBrains Mono) ─────────────────────
@@ -96,6 +97,7 @@ export default function RootLayout({
         <Navbar />
         <main className="min-h-screen pt-16">{children}</main>
         <Footer />
+        <SpeedInsights />
       </body>
     </html>
   );
